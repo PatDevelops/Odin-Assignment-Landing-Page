@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+.header-nav {
+  background-color: #1f2937;
+}
+
+/* Remove bullet points from links in nav */
+ul li {
+  list-style-type: none;
+}
+
+/* Remove underlines from links */
+.header-nav a {
+  text-decoration: none;
+  color: white;
+}
+
+.header-nav,
+.header-nav ul {
+  display: flex;
+}
+
+.header-logo {
+  font-size: 24px;
+  color: #f9faf8;
+}
+
+.header-nav {
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+.header-nav ul {
+  gap: 10px;
+}
