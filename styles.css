@@ -42,3 +42,52 @@ ul li {
 .header-nav ul {
   gap: 10px;
 }
+
+/* Hero section */
+
+.hero-main {
+  display: flex;
+  background-color: #1f2937;
+  gap: 25px;
+  padding: 25px;
+}
+
+.hero-header {
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+}
+
+.hero-sec-text {
+  font-size: 18px;
+  color: #e5e7eb;
+}
+
+.hero-container,
+.img-container {
+  flex: 1 1;
+  color: #f9faf8;
+}
+
+.hero-container {
+  flex: 2 1;
+}
+
+.img-container {
+  border: solid black 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.img-container img {
+  flex: 1 1 auto;
+}
+
+.hero-btn {
+  background-color: #3882f6;
+  font-size: 20px;
+  color: #f9faf8;
+  padding: 3px 13px;
+  border-radius: 15px;
+}
