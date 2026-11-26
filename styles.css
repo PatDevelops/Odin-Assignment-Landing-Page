@@ -20,7 +20,8 @@ ul li {
 /* Remove underlines from links */
 .header-nav a {
   text-decoration: none;
-  color: white;
+  font-size: 18px;
+  color: #f9faf8;
 }
 
 .header-nav,
@@ -90,4 +91,41 @@ ul li {
   color: #f9faf8;
   padding: 3px 13px;
   border-radius: 15px;
+}
+
+.main-horses-header {
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 900;
+  text-align: center;
+}
+
+.footer {
+  background-color: #1f2937;
+  text-align: center;
+}
+
+.main-section {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.main-horse-container {
+  display: flex;
+  gap: 25px;
+}
+
+.horse-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  flex: 1 1;
+}
+
+.main-img-container {
+  border: solid 2px #3882f6;
+  border-radius: 5%;
+  padding: 3px;
 }
