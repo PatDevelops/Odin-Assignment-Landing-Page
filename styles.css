@@ -120,6 +120,7 @@ ul li {
   display: flex;
   flex-direction: column;
   align-items: center;
+  text-align: center;
   gap: 10px;
   flex: 1 1;
 }
@@ -128,4 +129,36 @@ ul li {
   border: solid 2px #3882f6;
   border-radius: 5%;
   padding: 3px;
+}
+
+.horse-card p {
+  font-size: 0.85em;
+  font-weight: 250;
+}
+
+.quote {
+  background-color: #e5e7eb;
+  font-size: 36px;
+  color: #1f2937;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.quote-span {
+  font-weight: 700;
+  text-align: right;
+  font-style: italic;
+}
+
+.call2action {
+  background-color: #3882f6;
+  color: #f9faf8;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.call2action-header {
+  font-weight: 900;
+  font-size: 30px;
 }
