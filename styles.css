@@ -6,6 +6,21 @@
 
 body {
   font-family: "Roboto", sans-serif;
+  /* display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; */
+}
+
+.container,
+.container-5 {
+  background-color: #1f2937;
+}
+.container-3 {
+  background-color: #e5e7eb;
+}
+.container-4 {
+  background-color: #3882f6;
 }
 
 .header-nav {
@@ -48,7 +63,7 @@ ul li {
 
 .hero-main {
   display: flex;
-  background-color: #1f2937;
+
   gap: 25px;
   padding: 25px;
 }
@@ -137,7 +152,6 @@ ul li {
 }
 
 .quote {
-  background-color: #e5e7eb;
   font-size: 36px;
   color: #1f2937;
   font-weight: 300;
@@ -151,14 +165,28 @@ ul li {
 }
 
 .call2action {
-  background-color: #3882f6;
   color: #f9faf8;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  padding: 10px;
 }
 
 .call2action-header {
   font-weight: 900;
   font-size: 30px;
+}
+
+.call2action-btn {
+  background-color: #3882f6;
+  color: #f9faf8;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+header,
+section,
+footer {
+  max-width: 1200px;
+  margin: 0 auto;
 }
